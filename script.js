@@ -80,3 +80,5 @@ else {
 };
 
 console.log(toWatch); //Not sure if this is needed
+movieCount.textContent = `Movies Watched: ${watched.toString().padStart(2, "0")}/11`;
+console.log(movieList); //Tally!!
