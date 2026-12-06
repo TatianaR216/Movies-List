@@ -7,8 +7,7 @@ I only have a short time to watch the movies, so I need to make the most of my f
 
 # How to run it
 1. Open the live page: 
-2. Read the report under "My Christmas Movie List"
-Or click Code, then Download ZIP, unzip it, and open index.html in your browser.
+2. Or click Code, then Download ZIP, unzip it, and open index.html in your browser.
 
 # What it looks like when it works
 The list of movies is sorted
