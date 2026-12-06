@@ -33,6 +33,8 @@ const movies = [
 //Sort the movies from shortest time to longest. Putting "first.time - second.time" helps to sort them the way I want
 movies.sort((first, second) => first.runtime - second.runtime);
 
+//changing a movie from not watched to watched. 0 is the first movie on the list
+movies[0].watched;
 console.log(movies[0].watched); //this will return the false or "not watched" so that my tally can start with 11 movies to watch.
 
 //this is where my tally coding starts
