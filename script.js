@@ -81,3 +81,9 @@ else {
 
 console.log(toWatch); //Not sure if this is needed
 
+const countdown = document.getElementById("countdown");
+const today = new Date();
+const christmas = new Date(today.getFullYear(), 11, 25);
+const difference = christmas - today;
+const daysUntilChristmas = Math.ceil(difference / 86400000);
+countdown.textContent = `Days Until Christmas: ${daysUntilChristmas}`;
