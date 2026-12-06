@@ -47,3 +47,11 @@ const movieCount = document.getElementById("movie-count");
 //next line means "for the current movie of all the movies" print the movie titles
 for (const movie of movies) {
   console.log(movie.title);
+
+const listItem = document.createElement("li");
+const checkbox = document.createElement("input"); //tells the page to add a checkbox
+checkbox.type = "checkbox";
+checkbox.checked = movie.watched;
+checkbox.addEventListener("change", () => { //makes the checkbox 
+  movie.watched = checkbox.checked;
+  watched = 0;
