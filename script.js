@@ -60,3 +60,7 @@ checkbox.addEventListener("change", () => { //makes the checkbox
   if (movie.watched === true) {
     watched = watched + 1;
   }
+
+listItem.appendChild(checkbox);
+listItem.appendChild(movieText);
+movieList.appendChild(listItem); //adds the child to the parent. ***CC Assisted***
