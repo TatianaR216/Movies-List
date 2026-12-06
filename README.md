@@ -6,7 +6,7 @@ I want to watch 11 christmas movies from now until Christmas and I want to creat
 I only have a short time to watch the movies, so I need to make the most of my free time and try to watch as many as possible.
 
 # How to run it
-1. Open the live page: 
+1. Open the live page: https://tatianar216.github.io/Movies-List/ .
 2. Or click Code, then Download ZIP, unzip it, and open index.html in your browser.
 
 # What it looks like when it works
