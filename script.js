@@ -35,7 +35,12 @@ movies.sort((first, second) => first.runtime - second.runtime);
 
 console.log(movies[0].watched); //this will return the false or "not watched" so that my tally can start with 11 movies to watch.
 
-const movieList = document.getElementById("movie-list"); //this pulls the html document/list
+//this is where my tally coding starts
+let toWatch = 0; 
+let watched = 0;
+
+//this pulls the html document/list
+const movieList = document.getElementById("movie-list"); 
 const movieCount = document.getElementById("movie-count");
 for (const movie of movies) {
   console.log(movie.title);
