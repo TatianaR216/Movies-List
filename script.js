@@ -1,0 +1,31 @@
+//Home Alone 1: 103 mins
+//Home Alone 2: 120 mins
+//Krampus: 98 mins
+//The Santa Clause 1: 108 mins
+//Charlie Brown Christmas: 25 mins
+//This Christmas: 117 mins
+//Christmas with the Kranks: 98 mins
+//Harry Potter (1st one): 152 mins 
+//Arthur Christmas: 98 mins
+//The Polar Express: 99 mins
+//The Christmas Chronicles: 103 mins
+
+//For each movie on this list, sort them from shortest to longest
+//The bottom of the list should hold a tally of how many movies I have watched out of how many I wanted to watch in total
+//If the box is checked, it tallies the total watched over the total movies listed
+//Top of the page should show how many days until Christmas
+
+//List of movies with runtime and if it was watched or not. False = not watched
+const movies = [  
+  { title: "Home Alone", runtime: 103, watched: false }, 
+  { title: "Home Alone 2", runtime: 120, watched: false },
+  { title: "Krampus", runtime: 98, watched: false },
+  { title: "The Santa Clause", runtime: 108, watched: false },
+  { title: "Charlie Brown Christmas", runtime: 25, watched: false },
+  { title: "This Christmas", runtime: 117, watched: false },
+  { title: "Christmas with the Kranks", runtime: 98, watched: false },
+  { title: "Harry Potter and the Sorcerer's Stone", runtime: 152, watched: false },
+  { title: "Arthur Christmas", runtime: 98, watched: false },
+  { title: "The Polar Express", runtime: 99, watched: false },
+  { title: "The Christmas Chronicles", runtime: 103, watched: false },
+];
