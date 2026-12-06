@@ -42,5 +42,8 @@ let watched = 0;
 //this pulls the html document/list
 const movieList = document.getElementById("movie-list"); 
 const movieCount = document.getElementById("movie-count");
+//now I find which movies need to be watched
+
+//next line means "for the current movie of all the movies" print the movie titles
 for (const movie of movies) {
   console.log(movie.title);
