@@ -68,3 +68,11 @@ const movieText = document.createElement("span");
 listItem.appendChild(checkbox);
 listItem.appendChild(movieText);
 movieList.appendChild(listItem); //adds the child to the parent. ***CC Assisted***
+
+if (movie.watched === false) {
+  toWatch = toWatch + 1 
+ }
+else {
+  watched = watched + 1;
+}
+};
