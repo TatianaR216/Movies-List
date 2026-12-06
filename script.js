@@ -69,6 +69,8 @@ listItem.appendChild(checkbox);
 listItem.appendChild(movieText);
 movieList.appendChild(listItem); //adds the child to the parent. ***CC Assisted***
 
+movieText.textContent = `${movie.title}, runtime: ${movie.runtime} mins`; //makes the code show the time next to the movie on the list
+  
 if (movie.watched === false) {
   toWatch = toWatch + 1 
  }
