@@ -55,7 +55,7 @@ checkbox.checked = movie.watched;
 checkbox.addEventListener("change", () => { //makes the checkbox 
   movie.watched = checkbox.checked;
   watched = 0;
-
+//CC Assisted
   for (const movie of movies) {
   if (movie.watched === true) {
     watched = watched + 1;
