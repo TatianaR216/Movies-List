@@ -29,3 +29,6 @@ const movies = [
   { title: "The Polar Express", runtime: 99, watched: false },
   { title: "The Christmas Chronicles", runtime: 103, watched: false },
 ];
+
+//Sort the movies from shortest time to longest. Putting "first.time - second.time" helps to sort them the way I want
+movies.sort((first, second) => first.runtime - second.runtime);
