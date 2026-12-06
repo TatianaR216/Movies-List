@@ -74,6 +74,8 @@ movieText.textContent = `${movie.title}, runtime: ${movie.runtime} mins`; //make
 if (movie.watched === false) {
   toWatch = toWatch + 1 
  }
+
+console.log(toWatch); //Not sure if this is needed
 else {
   watched = watched + 1;
 }
