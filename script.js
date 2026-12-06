@@ -61,6 +61,10 @@ checkbox.addEventListener("change", () => { //makes the checkbox
     watched = watched + 1;
   }
 
+movieCount.textContent = `Movies Watched: ${watched.toString().padStart(2, "0")}/11`; 
+} //Tally
+}); //closes this loop
+const movieText = document.createElement("span");
 listItem.appendChild(checkbox);
 listItem.appendChild(movieText);
 movieList.appendChild(listItem); //adds the child to the parent. ***CC Assisted***
